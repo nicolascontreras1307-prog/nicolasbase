@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "68af957c75e9406680f9829c"
+  },
+  "Nombre": "Heladera Samsung No Frost 300L",
+  "Categoria": "Refrigeración",
+  "Precio": 850
+},
+{
+  "_id": {
+    "$oid": "68af957c75e9406680f9829d"
+  },
+  "Nombre": "Lavarropas LG 8kg",
+  "Categoria": "Lavado",
+  "Precio": 620
+},
+{
+  "_id": {
+    "$oid": "68af957c75e9406680f9829e"
+  },
+  "Nombre": "Microondas Whirlpool 20L",
+  "Categoria": "Cocina",
+  "Precio": 120
+},
+{
+  "_id": {
+    "$oid": "68af957c75e9406680f9829f"
+  },
+  "Nombre": "Televisor LG Smart TV 55''",
+  "Categoria": "Entretenimiento",
+  "Precio": 950
+},
+{
+  "_id": {
+    "$oid": "68af957c75e9406680f982a0"
+  },
+  "Nombre": "Aspiradora Philips PowerPro",
+  "Categoria": "Limpieza",
+  "Precio": 180
+}]
